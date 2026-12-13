@@ -1,0 +1,760 @@
+Script started on 2026-12-12 11:00:33+00:00 [TERM="linux" TTY="/dev/tty2" COLUMNS="160" LINES="50"]
+[?2004htrainee@aics-server:~/AICS204$ mkdir -p results/lab2
+[?2004l[?2004htrainee@aics-server:~/AICS204$ sha256sum casefiles/image_*.png casefiles/image_*.jpg | tee resu;tttt[K[K[K[K[Klts/lab2/image_hashes.txt
+[?2004ld1475eb4824d0246e215e2d96945c75c7908e89c983612e84f85058e845d1a52  casefiles/image_benign_adjustment.png
+e5bde3b4868d9d9d0a527b472fda45b8bddc6a159860ea7da73ade6dc9954b41  casefiles/image_edited.png
+746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189  casefiles/image_reference.png
+104822e55416a4c9a4d33a0c4a32a50810464f134b45cb167a27211043279424  casefiles/image_clean_recompressed.jpg
+[?2004htrainee@aics-server:~/AICS204$ file casefiles/images_* | tee results/lab2/image_filetypes.txt
+[?2004lcasefiles/images_*: cannot open `casefiles/images_*' (No such file or directory)
+[?2004htrainee@aics-server:~/AICS204$ file casefiles/images_* | tee results/lab2/image_filetypes.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[27@sha256sum casefiles/image_*.png casefiles/image_*.jpg | tee results/lab2/image_hash[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[27Pfile casefiles/images_* | tee results/lab2/image_filetyp[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lcasefiles/image_benign_adjustment.png:  PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced
+casefiles/image_clean_recompressed.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 800x480, components 3
+casefiles/image_edited.png:             PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced
+casefiles/image_reference.png:          PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced
+[?2004htrainee@aics-server:~/AICS204$ ls -l casefiles/image_*
+[?2004l-r--r--r-- 1 trainee trainee 17258 Nov  7 09:53 [0m[01;35mcasefiles/image_benign_adjustment.png[0m
+-r--r--r-- 1 trainee trainee 36272 Nov  7 09:53 [01;35mcasefiles/image_clean_recompressed.jpg[0m
+-r--r--r-- 1 trainee trainee 22443 Nov  7 09:53 [01;35mcasefiles/image_edited.png[0m
+-r--r--r-- 1 trainee trainee 17489 Nov  7 09:53 [01;35mcasefiles/image_reference.png[0m
+[?2004htrainee@aics-server:~/AICS204$ exiftool casefiles/image_reference.png casefiles/image_edited.png | teee [K[K results/lab2/exif_png.txt
+[?2004l======== casefiles/image_reference.png
+ExifTool Version Number         : 13.50
+File Name                       : image_reference.png
+Directory                       : casefiles
+File Size                       : 17 kB
+File Modification Date/Time     : 2026:11:07 09:53:10+00:00
+File Access Date/Time           : 2026:12:12 11:01:54+00:00
+File Inode Change Date/Time     : 2026:12:12 07:35:35+00:00
+File Permissions                : -r--r--r--
+File Type                       : PNG
+File Type Extension             : png
+MIME Type                       : image/png
+Image Width                     : 800
+Image Height                    : 480
+Bit Depth                       : 8
+Color Type                      : RGB
+Compression                     : Deflate/Inflate
+Filter                          : Adaptive
+Interlace                       : Noninterlaced
+Image Size                      : 800x480
+Megapixels                      : 0.384
+======== casefiles/image_edited.png
+ExifTool Version Number         : 13.50
+File Name                       : image_edited.png
+Directory                       : casefiles
+File Size                       : 22 kB
+File Modification Date/Time     : 2026:11:07 09:53:10+00:00
+File Access Date/Time           : 2026:12:12 11:01:54+00:00
+File Inode Change Date/Time     : 2026:12:12 07:35:35+00:00
+File Permissions                : -r--r--r--
+File Type                       : PNG
+File Type Extension             : png
+MIME Type                       : image/png
+Image Width                     : 800
+Image Height                    : 480
+Bit Depth                       : 8
+Color Type                      : RGB
+Compression                     : Deflate/Inflate
+Filter                          : Adaptive
+Interlace                       : Noninterlaced
+Image Size                      : 800x480
+Megapixels                      : 0.384
+    2 image files read
+[?2004htrainee@aics-server:~/AICS204$ exiftool casefiles/image_reference.png casefiles/image_edited.png | tee results/lab2/exif_png.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -l casefiles/image_*[Kfile casefiles/image_* | tee results/lab2/image_filetypes.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[38Pls -l casefiles/image_*exiftool casefiles/image_reference.png casefiles/image_edited.png | tee results/lab2/exif_png.txt[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -l casefiles/image_*[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kexit[K[K[K[Kclear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/AICS204$ clearexiftool casefiles/image_reference.png casefiles/image_edited.png | tee results/lab2/exif_png.txt[C[1P[1P[1@j[1@p[C[C[C[C[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@c[1@l[1@e[1@a[1@m[1P[1@n[1@_[1@r[1@e[1@c[1@o[1@m[1@[[1@r[1P[1P[1@p[1@r[1@e[1@s[1@s[1@e[1@e[1@e[1@e[1@d[1P[1P[1P[1P[1@d[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[1P[1P[1P[1P[1P[1@b[1@e[1@n[1@i[1@g[1@n[1@_[1@a[1@d[1@j[1@u[1@s[1@t[1@m[1@e[1@n[1@t[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[1P[1P[1@c[1@o[1@n[1@t[1@r[1@o[1@l[1@s[C[C[C[C
+[?2004l======== casefiles/image_clean_recompressed.jpg
+ExifTool Version Number         : 13.50
+File Name                       : image_clean_recompressed.jpg
+Directory                       : casefiles
+File Size                       : 36 kB
+File Modification Date/Time     : 2026:11:07 09:53:10+00:00
+File Access Date/Time           : 2026:12:12 11:01:54+00:00
+File Inode Change Date/Time     : 2026:12:12 07:35:35+00:00
+File Permissions                : -r--r--r--
+File Type                       : JPEG
+File Type Extension             : jpg
+MIME Type                       : image/jpeg
+JFIF Version                    : 1.01
+Resolution Unit                 : None
+X Resolution                    : 1
+Y Resolution                    : 1
+Image Width                     : 800
+Image Height                    : 480
+Encoding Process                : Baseline DCT, Huffman coding
+Bits Per Sample                 : 8
+Color Components                : 3
+Y Cb Cr Sub Sampling            : YCbCr4:4:4 (1 1)
+Image Size                      : 800x480
+Megapixels                      : 0.384
+======== casefiles/image_benign_adjustment.png
+ExifTool Version Number         : 13.50
+File Name                       : image_benign_adjustment.png
+Directory                       : casefiles
+File Size                       : 17 kB
+File Modification Date/Time     : 2026:11:07 09:53:10+00:00
+File Access Date/Time           : 2026:12:12 11:01:53+00:00
+File Inode Change Date/Time     : 2026:12:12 07:35:35+00:00
+File Permissions                : -r--r--r--
+File Type                       : PNG
+File Type Extension             : png
+MIME Type                       : image/png
+Image Width                     : 800
+Image Height                    : 480
+Bit Depth                       : 8
+Color Type                      : RGB
+Compression                     : Deflate/Inflate
+Filter                          : Adaptive
+Interlace                       : Noninterlaced
+Image Size                      : 800x480
+Megapixels                      : 0.384
+    2 image files read
+[?2004htrainee@aics-server:~/AICS204$ clear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/AICS204$ python labtools/image_triage.py --referene[Ke[Kve[K[Kce a[Kcasefiles/image_refee[Krence.png --query casefiles/image_edited.png --output results/lab 2/editeed[K[Kf
+[?2004l{
+  "reference": "casefiles/image_reference.png",
+  "query": "casefiles/image_edited.png",
+  "mean_absolute_pixel_difference_0_255": 3.607,
+  "reference_sha256": "746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189",
+  "query_sha256": "e5bde3b4868d9d9d0a527b472fda45b8bddc6a159860ea7da73ade6dc9954b41",
+  "caveat": "Reference comparison and compression residuals detect differences, not deepfakes or AI generation."
+}
+[?2004htrainee@aics-server:~/AICS204$ python labtools/image_triage.py --reference casefiles/image_reference.png --query casefiles/image_edited.png --output results/lab2/editef[Kd
+[?2004l{
+  "reference": "casefiles/image_reference.png",
+  "query": "casefiles/image_edited.png",
+  "mean_absolute_pixel_difference_0_255": 3.607,
+  "reference_sha256": "746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189",
+  "query_sha256": "e5bde3b4868d9d9d0a527b472fda45b8bddc6a159860ea7da73ade6dc9954b41",
+  "caveat": "Reference comparison and compression residuals detect differences, not deepfakes or AI generation."
+}
+[?2004htrainee@aics-server:~/AICS204$ python labtools/image_triage.py --reference casefiles/image_reference.png --query casefiles/image_edited.png --output results/lab2/edited[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/e[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/ed[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/edi[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/edit[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2/edite[1Pd[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc.png --output results/lab2/edited[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cl.png --output results/lab2/edi[1@t[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce.png --output results/lab2/ed[1@i[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ca.png --output results/lab2/e[1@d[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn.png --output results/lab2/[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C_.png --output results/lab2[1@/[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cr.png --output results/lab[1@2[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce.png --output results/la[1@b[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cc.png --output results/l[1@a[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Co.png --output results/[1@l[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cm.png --output results[1@/[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cp.png --output result[1@s[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cr.png --output resul[1@t[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce.png --output resu[1@l[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cs.png --output res[1@u[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cs.png --output re[1@s[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce.png --output r[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd.png --output [1@r[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cg --output r[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cg --output re[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cjg --output r[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpg --output [1@r[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[Krecompressed_controls[K
+[?2004l{
+  "reference": "casefiles/image_reference.png",
+  "query": "casefiles/image_clean_recompressed.jpg",
+  "mean_absolute_pixel_difference_0_255": 1.3119,
+  "reference_sha256": "746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189",
+  "query_sha256": "104822e55416a4c9a4d33a0c4a32a50810464f134b45cb167a27211043279424",
+  "caveat": "Reference comparison and compression residuals detect differences, not deepfakes or AI generation."
+}
+[?2004htrainee@aics-server:~/AICS204$ python labtools/image_triage.py --reference casefiles/image_reference.png --query casefiles/image_clean_recompressed.jpg --output results/lab2/recompressed_control[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@c[1@o[1@n[1@t[1@r[1@a[1@s[1@t[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cg --output r[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cg --output re[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpg --output r[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cng --output [1@r[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output r[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output re[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output res[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output resu[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output resul[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output result[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/l[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/la[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.png --output results/lab2[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ca.png --output results/lab[1@2[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd.png --output results/la[1@b[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cj.png --output results/l[1@a[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cu.png --output results/[1@l[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cs.png --output results[1@/[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ct.png --output result[1@s[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cm.png --output resul[1@t[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ce.png --output resu[1@l[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn.png --output res[1@u[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ct.png --output re[1@s[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output res[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output resu[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output resul[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output result[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cbn_adjustment.png --output resul[1@t[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cen_adjustment.png --output resu[1@l[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output res[1@u[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cin_adjustment.png --output re[1@s[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cgn_adjustment.png --output r[1@e[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cn_adjustment.png --output [1@r[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C_adjustment.png --output r[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l{
+  "reference": "casefiles/image_reference.png",
+  "query": "casefiles/image_benign_adjustment.png",
+  "mean_absolute_pixel_difference_0_255": 4.9614,
+  "reference_sha256": "746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189",
+  "query_sha256": "d1475eb4824d0246e215e2d96945c75c7908e89c983612e84f85058e845d1a52",
+  "caveat": "Reference comparison and compression residuals detect differences, not deepfakes or AI generation."
+}
+[?2004htrainee@aics-server:~/AICS204$ python labtools/image_triage.py --reference casefiles/image_reference.png --query casefiles/image_benign_adjustment.png --output results/lab2/contrast_control[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kclear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/AICS204$ cs ~/AICS204 && SOURCE[K[K[K[K[K[Ksource .venv/bin/activate
+[?2004lCommand 'cs' not found, but can be installed with:
+sudo apt install csound
+[?2004htrainee@aics-server:~/AICS204$ cs ~/AICS204 && source .venv/bin/activate[1P[1@d[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h(.venv) trainee@aics-server:~/AICS204$ cat > labtools/image_localise.py <<'EOF'
+[?2004l[?2004h> ![K$[K$[K#!/usr/bin/env python3
+[?2004l[?2004h> """Student addition: where do reference/query differences occur? (Pillow only)"""
+[?2004l[?2004h> from PIL import Image, ImageChops
+[?2004l[?2004h> import argparse, json
+[?2004l[?2004h> from pathlib import Path
+[?2004l[?2004h> ap = argparse.ArgumentParser()
+[?2004l[?2004h> ap.add_Argument[1P[1@A[1@a[C[C[C[C[C[C[C[C[1P[C[C[C[C[C[C[C[C('--referr[Kence',default='casefiles/image_refern[Kence.png')
+[?2004l[?2004h> ap.add_argument('--query', required=True)
+[?2004l[?2004h> ap.add_Argument[K[K[K[K[K[K[K[Kargument('--output',required[1@ [C[C[C[C[C[C[C[C=True)
+[?2004l[?2004h> a = ap.parse_args()
+[?2004l[?2004h> base = Image.open(a.refern[Kence).convert('RGB')
+[?2004l[?2004h> q = Image.opem[Kn(A[Ka.queru[Ky).convertt([K[K('RGB')
+[?2004l[?2004h> if base.size != q.size:
+[?2004l[?2004h>    q = q.resizz[Ke(base.size)
+[?2004l[?2004h> r, g, b=[K = ImageChops.difference(base, q).spilt()[K[K[K[K[Klit()
+[?2004l[?2004h> d = ImageChopd[Ks.lighterr[K(ImageChops.lighter(r, g), b)
+[?2004l[?2004h> total = base.size[0] * base.size[1]
+[?2004l[?2004h> res = {'query': a.queryy[K, 'image_size': list(base.size), 'thresholds': {}}
+[?2004l[?2004h> for t in (10,30 0[1P0[1@ [C[C):
+[?2004l[?2004h>    mask = d.point(lanmb[K[K[Kmbda v, t=t: 255 if v .[K> t else 0)
+[?2004l[?2004h>    n = mask.histogram()[255]
+[?2004l[?2004h>    res['thresholds'][str(t)]=[K = {
+[?2004l[?2004h>            [K[K[K[K'pixels_changed': n,
+[?2004l[?2004h>           [K[K[K'percent_of_image': round(100 * n / total,2),
+[?2004l[?2004h>           [K[K[K'bounding_box_left_top_right_bottom': list(mask.getbbox()) if n else None)
+[?2004l[?2004h> res['note'] = 'Spatial summary only; does not identify cause of AI genert[Kato[Kion.'
+[?2004l[?2004h> Path(a.output).parent.mkdir(parents=True, exist_ok=True)
+[?2004l[?2004h> Path(a.output).write_text(json.dumps(res, indent=2))
+[?2004l[?2004h> print(json.dumps(res, indent=2))
+[?2004l[?2004h> EOF
+[?2004l[?2004h(.venv) trainee@aics-server:~/AICS204$ ls -l labtools/image_localiz[Kse.py
+[?2004l-rw-rw-r-- 1 trainee trainee 1261 Dec 12 11:32 labtools/image_localise.py
+[?2004h(.venv) trainee@aics-server:~/AICS204$ ls -l labtools/image_localise.py[C[C[1P[1@3[C[C[1P[1P[1@h[1@e[1@a[1@d
+[?2004l#!/usr/bin/env python3
+"""Student addition: where do reference/query differences occur? (Pillow only)"""
+from PIL import Image, ImageChops
+[?2004h(.venv) trainee@aics-server:~/AICS204$ clae[K[Kear
+[?2004l[H[J[3J[?2004h(.venv) trainee@aics-server:~/AICS204$ for q in image_edited.png image_clean_recompressed.jpg image_benign_Ad[K[KADJUST[K[K[K[K[K[Kadjustment.png; do
+[?2004l[?2004h>     echo "== $q"
+[?2004l[?2004h>          [K[K[K[K[Kpython labtools/image_localise.py --query casei[Kfiles/$q --output resu;ts[K[K[Klts/lab2/localise_${q%.*}.json | grep -E "percent|bounding" -A1
+[?2004l[?2004h> done
+[?2004l== image_edited.png
+  File [35m"/home/trainee/AICS204/labtools/image_localise.py"[0m, line [35m25[0m
+    'bounding_box_left_top_right_bottom': list(mask.getbbox()) if n else None[1;31m)[0m
+                                                                             [1;31m^[0m
+[1;35mSyntaxError[0m: [35mclosing parenthesis ')' does not match opening parenthesis '{' on line 22[0m
+== image_clean_recompressed.jpg
+  File [35m"/home/trainee/AICS204/labtools/image_localise.py"[0m, line [35m25[0m
+    'bounding_box_left_top_right_bottom': list(mask.getbbox()) if n else None[1;31m)[0m
+                                                                             [1;31m^[0m
+[1;35mSyntaxError[0m: [35mclosing parenthesis ')' does not match opening parenthesis '{' on line 22[0m
+== image_benign_adjustment.png
+  File [35m"/home/trainee/AICS204/labtools/image_localise.py"[0m, line [35m25[0m
+    'bounding_box_left_top_right_bottom': list(mask.getbbox()) if n else None[1;31m)[0m
+                                                                             [1;31m^[0m
+[1;35mSyntaxError[0m: [35mclosing parenthesis ')' does not match opening parenthesis '{' on line 22[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ sed -i "25s/None)\$None}" Lab[K[K[Klabtools/image_localise.py
+[?2004lsed: -e expression #1, char 15: unterminated `s' command
+[?2004h(.venv) trainee@aics-server:~/AICS204$ sed -i "25s/None)\$None}" labtools/image_localise.py[C[C[C[C[C[C[C[C[C[C[C[C[C[1@/[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@/[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h(.venv) trainee@aics-server:~/AICS204$ sed - [Kn '20,27p' labtools/image_localise.py
+[?2004l   mask = d.point(lambda v, t=t: 255 if v > t else 0)
+   n = mask.histogram()[255]
+   res['thresholds'][str(t)] = {
+       'pixels_changed': n,
+       'percent_of_image': round(100 * n / total,2),
+       'bounding_box_left_top_right_bottom': list(mask.getbbox()) if n else None}
+res['note'] = 'Spatial summary only; does not identify cause of AI generation.'
+Path(a.output).parent.mkdir(parents=True, exist_ok=True)
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python -m py_complil[Ke[K[K[Kile labtools/image_locccccc[K[K[K[K[Kalise.py && echo SYNTAC[KX OK
+[?2004lSYNTAX OK
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python -m py_compile labtools/image_localise.py && echo SYNTAX OK[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[23Psed -n '20,27p' labtools/image_localise.py[12@i "25s/None)\$/None}/"[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2PNone}[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cfor q in image_edited.png image_clean_recompressed.jpg image_benign_adjustment.png; do     echo "== $q";     python labtools/image_localise.py --query casefiles/$q --output results/lab2/localise_${q%.*}.json | grep -E "percent|bounding" -A1; done
+[?2004l== image_edited.png
+      "[01;31m[Kpercent[m[K_of_image": 6.16,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": [
+        415,
+[36m[K--[m[K
+      "[01;31m[Kpercent[m[K_of_image": 2.65,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": [
+        415,
+== image_clean_recompressed.jpg
+      "[01;31m[Kpercent[m[K_of_image": 4.57,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": [
+        0,
+[36m[K--[m[K
+      "[01;31m[Kpercent[m[K_of_image": 0.17,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": [
+        30,
+== image_benign_adjustment.png
+      "[01;31m[Kpercent[m[K_of_image": 28.26,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": [
+        0,
+[36m[K--[m[K
+      "[01;31m[Kpercent[m[K_of_image": 0.0,
+      "[01;31m[Kbounding[m[K_box_left_top_right_bottom": null
+    }
+[?2004h(.venv) trainee@aics-server:~/AICS204$ CLEAR
+[?2004lCLEAR: command not found
+[?2004h(.venv) trainee@aics-server:~/AICS204$ clear
+[?2004l[H[J[3J[?2004h(.venv) trainee@aics-server:~/AICS204$ for f in results/lab2/locc[KAL[K[Kalise_*.json; do
+[?2004l[?2004h>  [K  echo "== $f"
+[?2004l[?2004h>   python -c "import json,sys; d=[K [K= json[K[K[K[K[Kjson.load(open('$f')['thresholds']; [print [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[C[Cfor f in results/lab2/localise_*.json; do   echo "== $f"[C[Cclear[K[C[CCLEAR[C[Cclear
+[?2004l[?2004h> 
+[?2004l[?2004h> ^C[?2004l[?2004h[?2004l
+[?2004h(.venv) trainee@aics-server:~/AICS204$ for f in results/lab2/localise_*.json; do   echo "== $f"; clear; [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cclear[Kfor f in results/lab2/localise_*.json; do   echo "== $f"; clear; [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kdo
+[?2004l[?2004h>   echo "== $f"
+[?2004l[?2004h>   python -c "import json,sys; d=json.load(open('4[K$F[Kf'))['thresholds']; [print('  >%s: %$[Ks%% box=%s' % (t, v['percent_of_image'], v['bounding_box_left_top_right_b ottom'}))  [Kfor[1P[1@][C[C[C[C[C r[1Pr[C t,v in d.items()]"
+[?2004l[?2004h> done
+[?2004l== results/lab2/localise_image_benign_adjustment.json
+  >10: 28.26% box=[0, 0, 800, 421]
+  >30: 0.0% box=None
+== results/lab2/localise_image_clean_recompressed.json
+  >10: 4.57% box=[0, 24, 800, 424]
+  >30: 0.17% box=[30, 24, 727, 423]
+== results/lab2/localise_image_edited.json
+  >10: 6.16% box=[415, 190, 726, 266]
+  >30: 2.65% box=[415, 190, 726, 266]
+[?2004h(.venv) trainee@aics-server:~/AICS204$ ls -R results/lab2
+[?2004lresults/lab2:
+[0m[01;34mcontrast_control[0m  [01;34meditef[0m             exif_png.txt         image_hashes.txt                       localise_image_clean_recompressed.json  [01;34mrecompressed_control[0m
+[01;34medited[0m            exif_controls.txt  image_filetypes.txt  localise_image_benign_adjustment.json  localise_image_edited.json
+
+results/lab2/contrast_control:
+[01;35mcompression_residual_illustration.png[0m  image_metrics.json  [01;35mreference_difference.png[0m
+
+results/lab2/edited:
+[01;35mcompression_residual_illustration.png[0m  image_metrics.json  [01;35mreference_difference.png[0m
+
+results/lab2/editef:
+[01;35mcompression_residual_illustration.png[0m  image_metrics.json  [01;35mreference_difference.png[0m
+
+results/lab2/recompressed_control:
+[01;35mcompression_residual_illustration.png[0m  image_metrics.json  [01;35mreference_difference.png[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ cmp results/lab2/editeed[K[Kd/image_metrics.json results/al[K[Klab2/editef/image_metrics.json && echo IDENTICAL
+[?2004lIDENTICAL
+[?2004h(.venv) trainee@aics-server:~/AICS204$ RM[K[Krm -r results/lab2/editef
+[?2004l[?2004h(.venv) trainee@aics-server:~/AICS204$ ls resu;ts[K[K[Klts/lab2
+[?2004l[0m[01;34mcontrast_control[0m  exif_controls.txt  image_filetypes.txt  localise_image_benign_adjustment.json   localise_image_edited.json
+[01;34medited[0m            exif_png.txt       image_hashes.txt     localise_image_clean_recompressed.json  [01;34mrecompressed_control[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python3 - <<'EOF'
+[?2004l[?2004h> =[Kp=[K - [K[K= 'worksheets/Media_Analysis_Matrix.csv'
+[?2004l[?2004h> rows = list(csv.reader(open(p)))
+[?2004l[?2004h> for r in rows:
+[?2004l[?2004h>    if r[0[[K] = [K= 'E01':
+[?2004l[?2004h>         [K[Kr[2] = 'image_reference.png (SHA-256 746d8a6050aa4d0a...); known refern[Kence'
+[?2004l[?2004h>       r[3] = 'Yes; all 4 image hashes matched trau[Kining_mai[Knifest.json before and after analysis'
+[?2004l[?2004h>       [Kr[[K[K r[4] = 'ExifTool: only contaien[K[Kner properties (PNG/JPEG);) )8)0)0)X)4)0)0);) )8)-)B)I)T)[1P)[1P)[1P)b)i)t) )R)G)B)[C; no camera; software or C2PA daat[K[Kta; reference and ef[Kdited file have identical m etadata layout; file-system times reflect handling not creation'
+[?2004l[?2004h>          [K[K[K[K r[5] = 'editeeeeeed[K[K[K[K[Kd[K[Kd: 6.16% of pixx[Kedl[K[Kl [Ks differ by >10; 2.65$[K% by >30; one box x415-726 y190-266 (mean diff 3.607); recompressed;[K: diffuse; 0.17% >30 (mean 1.3119) ; contrast: 28.265[K% > 10[K[K[K10 but 0% >30 (mean 4.9614)'
+[?2004l[?2004h>        [K[K 4[Kr[6] = 'JPEG recompression; global brihg[K[Kghtness or contrast chna[K[Kange; resizing [K; screenshot; social-media re-encoding [K; ELA-style residual lights up edges on  any image'
+[?2004l[?2004h>      r[K r[7] = 'High witi[Khin this controlled lab (known reference available); would be low without a reference'
+[?2004l[?2004h>          [K[K[K[K r[8] = 'image_edited.png = controlled localo[Kiz[Ksed edit; recompressed and contrast = bengi[K[Kign processing; origin or AI generation not established'
+[?2004l[?2004h> csv.writer [K(open,[K(p, 'w', newline='')).writerows(rows)
+[?2004l[?2004h> EOF
+[?2004lTraceback (most recent call last):
+  File [35m"<stdin>"[0m, line [35m2[0m, in [35m<module>[0m
+[1;35mNameError[0m: [35mname 'csv' is not defined. Did you forget to import 'csv'?[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python3 - <<'EOF'
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rows = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA-256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+      r[4] = 'ExifTool: only container properties (PNG/JPEG; 800X400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+      r[5] = 'edited: 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-266 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+      r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+      r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+      r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pls results/lab2
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 - <<'EOF'
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rows = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA-256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+      r[4] = 'ExifTool: only container properties (PNG/JPEG; 800X400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+      r[5] = 'edited: 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-266 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+      r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+      r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+      r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[?2004lTraceback (most recent call last):
+  File [35m"<stdin>"[0m, line [35m2[0m, in [35m<module>[0m
+[1;35mNameError[0m: [35mname 'csv' is not defined. Did you forget to import 'csv'?[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python3 - <<'EOF'
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rows = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA-256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+      r[4] = 'ExifTool: only container properties (PNG/JPEG; 800X400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+      r[5] = 'edited: 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-266 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+      r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+      r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+      r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[2Pls results/lab2
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Crm -r results/lab2/editefcmp results/lab2/edited/image_metrics.json results/lab2/editef/image_metrics.json && echo IDENTICAL[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -R results/lab2[Kfor f in results/lab2/localise_*.json; do   echo "== $f";   python -c "import json,sys; d=json.load(open('$f'))['thresholds']; [print('  >%s: %s%% box=%s' % (t, v['percent_of_image'], v['bounding_box_left_top_right_bottom'])) for t,v in d.items()]"; done[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cls -R results/lab2[K
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccmp results/lab2/edited/image_metrics.json results/lab2/editef/image_metrics.json && echo IDENTICAL[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kpython3 - <<'EOF'
+[?2004l[?2004h> import csv
+[?2004l[?2004h> ^V[K^V^V[K[K^C[?2004l[?2004h[?2004l
+[?2004h(.venv) trainee@aics-server:~/AICS204$ ^V^V^V[K[K[Kpython3 - <<'EOF'
+import csv
+[Ap = 'worksheets/Media_Analysis_Matrix.csv'
+rows = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA-256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+      r[4] = 'ExifTool: only container properties (PNG/JPEG; 800X400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+      r[5] = 'edited: 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-266 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+      r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+      r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+      r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[Aimport csv                                
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[K[A[C[C[C[C[C[C[C[C[C[C[K[K[K[K[K[K[K[K[K[K[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h> import csv
+[?2004l[?2004h> p = 'worksheets/Media_Analysis_Matrix.csv'
+[?2004l[?2004h> rowws = list(csv.reader(open(p)))
+[?2004l[?2004h> for r in rows:
+[?2004l[?2004h>    if r[0[[K] == 'E01':
+[?2004l[?2004h>       R[2[K[K[Kr[2] = 'image_reference.png (
+[?2004l[?2004h> python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CSHA256 746D8A[K[K[Kd8a6050aa4d0a...); known reference'
+[?2004l[?2004h>        [K[K[Kr[3] = 'Yes:[K; all 4 image hashes matched training_manifest.json before am[Knd after analysis'
+[?2004l[?2004h>       [K[Kr[4] = 'Exiftool: Only contaimer[K[K[Kner properte[Kies (PNG/JPEG; 800x400; 8 bit[K[K[K[K-bit RGB); no camers[Ka [K; softe[Kware or C2PA data; reference and edited file has[Kvve[K[Ke identical met adata layout; file-system times reflect handling not creation'
+[?2004l[?2004h>     r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-756[K[K26 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119);  contrast: 28.26% >10 but 0% >>>>30[K[K[K[K[K30 (mean 4.9614)'
+[?2004l[?2004h>     r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding [K; ela[K[K[KELA-style residual lihhh[K[K[Kghts up egd[K[Kdges i[Kon an y image'
+[?2004l[?2004h>       [K[Kr[7] = 'High within thiis [K[K[Ks controlled lab (known reference available); would be low without a reference'
+[?2004l[?2004h>    r[K r[8] = 'image_edited.png = controlled localo[Kised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+[?2004l[?2004h> s[Kcsv.writer(opem[Kn(p, 'w' ,[K[K, newline='')).writerows(rows)
+[?2004l[?2004h> EOF
+[?2004l  File [35m"<stdin>"[0m, line [35m6[0m
+    r[2] = [1;31m'[0mimage_reference.png (
+           [1;31m^[0m
+[1;35mSyntaxError[0m: [35munterminated string literal (detected at line 6)[0m
+[?2004h(.venv) trainee@aics-server:~/AICS204$ python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+    r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+    r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+    r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+    r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+    r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+    r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[A[A[A[A[A[A[A[A[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+    r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+    r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+    r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+    r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+    r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+    r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+    r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+    r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+    r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+    r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+    r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+    r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [A[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any [1@i[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); co[1@n[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metad[1@a[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [1@ [A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+     r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+     r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+     r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+     r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+     r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [1@ [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [1@ [A[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cpython3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (
+python3 - <<'EOF'
+import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+rowws = list(csv.reader(open(p)))
+for r in rows:
+   if r[0] == 'E01':
+      r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+      r[3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis'
+     r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical metadata layout; file-system times reflect handling not creation' 
+     r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)' 
+     r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any image' 
+       r[7] = 'High within this controlled lab (known reference available); would be low without a reference'
+       r[8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established'
+csv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF
+[A[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[A[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[1@ [A[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); c[1@o[A[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C r[4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[1@d[A[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C                 import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C                                   import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C                    import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C              import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C                                 import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C                                          import csv
+p = 'worksheets/Media_Analysis_Matrix.csv'
+[10Prows = list(csv.reader(open(p)))
+[18Pfor r in rows:
+[6@   if r[0] == 'E01'
+[C[C[C   r[2] = 'image_reference.png (SHA256 746d8a6050aa4d0a...); known reference'
+[C[C[C[C[C[C[C[C[15@3] = 'Yes; all 4 image hashes matched training_manifest.json before and after analysis
+[C[C[C[C[C[C[C[C4] = 'Exiftool: Only container properties (PNG/JPEG; 800x400; 8-bit RGB); no camera; software or C2PA data; reference and edited file have identical meta[98Pdata layout; file-system times reflect handling not creation'
+      r[5] = 'edited; 6.16% of pixels differ by >10; 2.65% by >30; one box x415-726 y190-256 (mean diff 3.607); recompressed: diffuse; 0.17% >30 (mean 1.3119); contrast: 28.26% >10 but 0% >30 (mean 4.9614)'                                                                                                                        r[6] = 'JPEG recompression; global brightness or contrast change; resizing; screenshot; social-media re-encoding; ELA-style residual lights up edges on any[Cimage'                                                                                                                                                         [C[100@    r[7] = 'High within this controlled lab (known reference available); would be low without a referenc
+[C[C[C[C[C[C[C[C[39@8] = 'image_edited.png = controlled localised edit; recompressed and contrast = benign processing; origin or AI generation not established
+[95Pcsv.writer(open(p, 'w', newline='')).writerows(rows)
+EOF                                                 
+[K
+[K[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C          import csv
+p = 'worksheets/Media_Analysis_Matrix.

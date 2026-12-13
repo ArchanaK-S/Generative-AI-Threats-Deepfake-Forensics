@@ -1,0 +1,117 @@
+Script started on 2026-12-13 08:37:43+00:00 [TERM="linux" TTY="/dev/tty1" COLUMNS="160" LINES="50"]
+[?2004htrainee@aics-server:~/AICS204$ python labtools/provenance_check.py --output results/lab4/provenance_check.json
+[?2004lHash verification PASSED 9 records
+[?2004htrainee@aics-server:~/AICS204$ grep -c match[1@'[1@"[C[C[C[C[C: true' resu;[Klts/lab4/provenance_check.json
+[?2004l0
+[?2004htrainee@aics-server:~/AICS204$ python-3[K[K3 -c "import json; print(json.load(open('casefiles/training_manifest.json'))['lab_notice'])"
+[?2004lSIMULATED TRAINING ARTIFACTS ONLY. No real people and no voice cloning. This JSON is not a signed C2PA credential.
+[?2004htrainee@aics-server:~/AICS204$ mkdir -p ~/work
+[?2004l[?2004htrainee@aics-server:~/AICS204$ cp casefiles/image_reference.png ~/work/test_copy.png
+[?2004l[?2004htrainee@aics-server:~/AICS204$ printf 'x' >> ~/work/test_copy.png
+[?2004lbash: /home/trainee/work/test_copy.png: Permission denied
+[?2004htrainee@aics-server:~/AICS204$ clear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/AICS204$ chmod u+w ~/work/test_copy.png
+[?2004l[?2004htrainee@aics-server:~/AICS204$ printf 'x' >> ~/work/test_copy.png
+[?2004l[?2004htrainee@aics-server:~/AICS204$ sha256sum casefiles/image_reference.png ~/work/test_copy.png | tee results/lab4/tamper_test.txt
+[?2004l746d8a6050aa4d0a9d7c7e8261fccef18e54e91b4406057ec3bd137bb84f4189  casefiles/image_reference.png
+178e5411f58bb582327b01b23547f1f9da40e1ec84e4eee200dc29726f9cb1eb  /home/trainee/work/test_copy.png
+[?2004htrainee@aics-server:~/AICS204$ ls -l casefiles/image_reference.png ~/work/test_copy.png
+[?2004l-rw-r--r-- 1 trainee trainee 17490 Dec 13 08:44 [0m[01;35m/home/trainee/work/test_copy.png[0m
+-r--r--r-- 1 trainee trainee 17489 Nov  7 09:53 [01;35mcasefiles/image_reference.png[0m
+[?2004htrainee@aics-server:~/AICS204$ python labtools/provenance_check.py --output resu;ts[K[K[Klts/lab4/provenance_after_tampl[Ker.json
+[?2004lHash verification PASSED 9 records
+[?2004htrainee@aics-server:~/AICS204$ for f in casefiles/image_* casefiles/video_* casefiles/audio_*; do
+[?2004l[?2004h>   printf "%s;[K: " "$f"; grep -a -i -c -E "c2pa|jumb|contentcredentials" "$f"
+[?2004l[?2004h> done | tee resu;ts[K[K[Klts/lab4/c2pa_marker_Search[K[K[K[K[K[Ksearch.txt
+[?2004lcasefiles/image_benign_adjustment.png: 0
+casefiles/image_clean_recompressed.jpg: 0
+casefiles/image_edited.png: 0
+casefiles/image_reference.png: 0
+casefiles/video_reference.mp4: 0
+casefiles/video_temporal_edit.mp4: 0
+casefiles/audio_reference.wav: 0
+casefiles/audio_spliced.wav: 0
+[?2004htrainee@aics-server:~/AICS204$ for t in 0.30 0.50 0.75; do
+[?2004l[?2004h>   python labtools/validation_metrics.py --threshold $t --output results/lab4/metrics_thr_$t.json | grep -E "threshold|true_|false_|precision|recall|accuracy"
+[?2004l[?2004h> done | tee resut;[K[Klts/lab4/metrics_summary.txt
+[?2004l  "threshold": 0.3,
+  "true_positive": 5,
+  "false_positive": 4,
+  "true_negative": 2,
+  "false_negative": 1,
+  "precision": 0.5556,
+  "recall": 0.8333,
+  "false_positive_rate": 0.6667,
+  "accuracy": 0.5833,
+  "threshold": 0.5,
+  "true_positive": 4,
+  "false_positive": 2,
+  "true_negative": 4,
+  "false_negative": 2,
+  "precision": 0.6667,
+  "recall": 0.6667,
+  "false_positive_rate": 0.3333,
+  "accuracy": 0.6667,
+  "threshold": 0.75,
+  "true_positive": 2,
+  "false_positive": 0,
+  "true_negative": 6,
+  "false_negative": 4,
+  "precision": 1.0,
+  "recall": 0.3333,
+  "false_positive_rate": 0.0,
+  "accuracy": 0.6667,
+[?2004htrainee@aics-server:~/AICS204$ clear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/AICS204$ mkdir -p ~/scratch_tests
+[?2004l[?2004htrainee@aics-server:~/AICS204$ cp -r labtools tests requirements.txt ~/scratch_tests/
+[?2004l[?2004htrainee@aics-server:~/AICS204$ cd ~/scratch_tests
+[?2004l[?2004htrainee@aics-server:~/scratch_tests$ python -m[K[K-m unitest discover -s tests -c[Kv 2>&1 | tes[K[Kee ~/AICA[Ks[KS204/resukts[K[K[Klts/lab4/unittest_outpt[Kut.txt
+[?2004l/home/trainee/AICS204/.venv/bin/python: No module named unitest
+[?2004htrainee@aics-server:~/scratch_tests$ python -m unitest discover -s tests -v 2>&1 | tee ~/AICS204/results/lab4/unittest_output.txt[1@t[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lGenerated 8 casefiles in /home/trainee/scratch_tests/casefiles
+test_audio (test_labs.LabSmokeTests.test_audio) ... ok
+test_casefiles_and_hash (test_labs.LabSmokeTests.test_casefiles_and_hash) ... ok
+test_image (test_labs.LabSmokeTests.test_image) ... ok
+test_validation_metrics (test_labs.LabSmokeTests.test_validation_metrics) ... ERROR
+test_video_if_available (test_labs.LabSmokeTests.test_video_if_available) ... ok
+
+======================================================================
+ERROR: test_validation_metrics (test_labs.LabSmokeTests.test_validation_metrics)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/trainee/scratch_tests/tests/test_labs.py", line 18, in test_validation_metrics
+    self.run_lab('validation_metrics.py');m=json.loads((ROOT/'results/validation_metrics.json').read_text());self.assertEqual(m['sample_count'],12);self.assertGreater(m['false_positive'],0);self.assertGreater(m['false_negative'],0)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/trainee/scratch_tests/tests/test_labs.py", line 9, in run_lab
+    p=subprocess.run([sys.executable,str(ROOT/'labtools'/script),*args],cwd=ROOT,check=True,capture_output=True,text=True)
+  File "/usr/lib/python3.14/subprocess.py", line 578, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['/home/trainee/AICS204/.venv/bin/python', '/home/trainee/scratch_tests/labtools/validation_metrics.py']' returned non-zero exit status 1.
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.540s
+
+FAILED (errors=1)
+[?2004htrainee@aics-server:~/scratch_tests$ clae[K[Kear
+[?2004l[H[J[3J[?2004htrainee@aics-server:~/scratch_tests$ mkdir -p cccc[Kca[K[K[K[Kasefiles
+[?2004l[?2004htrainee@aics-server:~/scratch_tests$ cp ~/AICS204/casefiel[K[Kles/synthetic_detector_scores.csv casefiles/
+[?2004l[?2004htrainee@aics-server:~/scratch_tests$ python -m unittest die[Kscover -s tests -v 2>&1 | tee ~/AICS204/RESU[K[K[K[Kresults/lab4/unittest_output.txt
+[?2004lGenerated 9 casefiles in /home/trainee/scratch_tests/casefiles
+test_audio (test_labs.LabSmokeTests.test_audio) ... ok
+test_casefiles_and_hash (test_labs.LabSmokeTests.test_casefiles_and_hash) ... ok
+test_image (test_labs.LabSmokeTests.test_image) ... ok
+test_validation_metrics (test_labs.LabSmokeTests.test_validation_metrics) ... ok
+test_video_if_available (test_labs.LabSmokeTests.test_video_if_available) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 1.243s
+
+OK
+[?2004htrainee@aics-server:~/scratch_tests$ cd ~/AICS204
+[?2004l[?2004htrainee@aics-server:~/AICS204$ PYTHO[K[K[K[K[Kpython ;ab[K[K[Klabtools/provenance_check.py --output reus[K[Ksults/lab4/provenance_after_tests.json
+[?2004lHash verification PASSED 9 records
+[?2004htrainee@aics-server:~/AICS204$ exit
+[?2004lexit
+
+Script done on 2026-12-13 09:01:00+00:00 [COMMAND_EXIT_CODE="0"]

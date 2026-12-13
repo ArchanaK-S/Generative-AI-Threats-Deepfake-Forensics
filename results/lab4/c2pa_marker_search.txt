@@ -1,0 +1,8 @@
+casefiles/image_benign_adjustment.png: 0
+casefiles/image_clean_recompressed.jpg: 0
+casefiles/image_edited.png: 0
+casefiles/image_reference.png: 0
+casefiles/video_reference.mp4: 0
+casefiles/video_temporal_edit.mp4: 0
+casefiles/audio_reference.wav: 0
+casefiles/audio_spliced.wav: 0

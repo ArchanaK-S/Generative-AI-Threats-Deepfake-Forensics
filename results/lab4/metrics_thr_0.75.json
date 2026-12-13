@@ -1,0 +1,13 @@
+{
+  "threshold": 0.75,
+  "sample_count": 12,
+  "true_positive": 2,
+  "false_positive": 0,
+  "true_negative": 6,
+  "false_negative": 4,
+  "precision": 1.0,
+  "recall": 0.3333,
+  "false_positive_rate": 0.0,
+  "accuracy": 0.6667,
+  "caveat": "These are instructor-authored synthetic scores for EDIT classification, NOT a functioning deepfake detection model."
+}

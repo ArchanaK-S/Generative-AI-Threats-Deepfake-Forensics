@@ -1,0 +1,25 @@
+{
+  "query": "casefiles/image_benign_adjustment.png",
+  "image_size": [
+    800,
+    480
+  ],
+  "thresholds": {
+    "10": {
+      "pixels_changed": 108535,
+      "percent_of_image": 28.26,
+      "bounding_box_left_top_right_bottom": [
+        0,
+        0,
+        800,
+        421
+      ]
+    },
+    "30": {
+      "pixels_changed": 0,
+      "percent_of_image": 0.0,
+      "bounding_box_left_top_right_bottom": null
+    }
+  },
+  "note": "Spatial summary only; does not identify cause of AI generation."
+}

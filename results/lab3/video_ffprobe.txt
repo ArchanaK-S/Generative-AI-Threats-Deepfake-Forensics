@@ -1,0 +1,22 @@
+== video_reference.mp4
+codec_name=h264
+width=800
+height=480
+avg_frame_rate=6/1
+duration_ts=73728
+duration=6.000000
+nb_frames=36
+format_name=mov,mp4,m4a,3gp,3g2,mj2
+duration=6.000000
+size=23360
+== video_temporal_edit.mp4
+codec_name=h264
+width=800
+height=480
+avg_frame_rate=6/1
+duration_ts=73728
+duration=6.000000
+nb_frames=36
+format_name=mov,mp4,m4a,3gp,3g2,mj2
+duration=6.000000
+size=23126

@@ -1,0 +1,4 @@
+casefiles/image_benign_adjustment.png:  PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced
+casefiles/image_clean_recompressed.jpg: JPEG image data, JFIF standard 1.01, aspect ratio, density 1x1, segment length 16, baseline, precision 8, 800x480, components 3
+casefiles/image_edited.png:             PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced
+casefiles/image_reference.png:          PNG image data, 800 x 480, 8-bit/color RGB, non-interlaced

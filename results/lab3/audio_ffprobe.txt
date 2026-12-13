@@ -1,0 +1,14 @@
+== audio_reference.wav
+codec_name=pcm_s16le
+sample_rate=16000
+channels=1
+format_name=wav
+duration=3.000000
+size=96044
+== audio_spliced.wav
+codec_name=pcm_s16le
+sample_rate=16000
+channels=1
+format_name=wav
+duration=3.000000
+size=96044
